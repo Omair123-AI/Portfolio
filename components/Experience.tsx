@@ -2,24 +2,10 @@ export default function Experience() {
   const experiences = [
     {
       id: 1,
-      title: 'Senior Developer',
-      company: 'Tech Company Inc',
-      period: '2023 - Present',
-      description: 'Led development of key features and mentored junior developers.',
-    },
-    {
-      id: 2,
-      title: 'Full Stack Developer',
-      company: 'Digital Innovations',
-      period: '2022 - 2023',
-      description: 'Built and maintained multiple client projects with modern tech stack.',
-    },
-    {
-      id: 3,
-      title: 'Junior Developer',
-      company: 'Startup Hub',
-      period: '2021 - 2022',
-      description: 'Started my career learning full stack development and best practices.',
+      title: 'Aspiring AI Developer',
+      company: 'Open to Opportunities',
+      period: 'Present',
+      description: 'Actively seeking internships or entry-level roles in AI, Data Analysis, or Web Development.',
     },
   ]
 

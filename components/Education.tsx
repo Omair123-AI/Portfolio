@@ -10,16 +10,9 @@ export default function Education() {
     {
       id: 2,
       degree: 'Certified AI Engineer',
-      school: 'Cyberpulse of Technology',
+      school: 'Cyberpulse Institute of Technology',
       year: '2026',
       details: 'Completed comprehensive AI engineering bootcamp',
-    },
-    {
-      id: 3,
-      degree: 'Advanced React Specialization',
-      school: 'Tech Academy',
-      year: '2022',
-      details: 'Mastered advanced React patterns and hooks',
     },
   ]
 

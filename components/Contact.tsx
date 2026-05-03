@@ -104,12 +104,12 @@ export default function Contact() {
                   href="mailto:your@email.com"
                   className="text-lg font-medium text-[var(--primary)] hover:opacity-80"
                 >
-                  your@email.com
+                  farhanliaqat715@email.com
                 </a>
               </div>
               <div>
                 <p className="text-[var(--muted-foreground)] mb-2">Location</p>
-                <p className="text-lg font-medium">Your City, Country</p>
+                <p className="text-lg font-medium">Lahore, Pakistan</p>
               </div>
               <div>
                 <p className="text-[var(--muted-foreground)] mb-3">

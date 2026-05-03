@@ -67,7 +67,7 @@ export default function Footer() {
             <p className="text-[var(--muted-foreground)] text-sm mb-2">
               Have a question? Feel free to reach out!
             </p>
-            <a href="mailto:your@email.com" className="text-[var(--primary)] font-medium hover:opacity-80">
+            <a href="mailto:farhanliaqat715@email.com" className="text-[var(--primary)] font-medium hover:opacity-80">
               farhanliaqat715@email.com
             </a>
           </div>
@@ -76,7 +76,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="border-t border-[var(--border)] pt-8 text-center text-sm text-[var(--muted-foreground)]">
           <p>
-            © {currentYear} Your Name. All rights reserved. | Made with ❤️
+            © {currentYear} Omair Ali. All rights reserved. | Made with ❤️
           </p>
         </div>
       </div>

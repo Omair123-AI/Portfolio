@@ -20,10 +20,10 @@ export default function About() {
           </div>
           <div className="grid grid-cols-2 gap-4">
             {[
-              { label: 'Projects Completed', value: '7+' },
+              { label: 'Projects Completed', value: '3+' },
               { label: 'Years Experience', value: '1+' },
-              { label: 'Happy Clients', value: '5+' },
-              { label: 'Code Commits', value: '150+' },
+              { label: 'Happy Clients', value: '0' },
+              { label: 'Code Commits', value: '100+' },
             ].map((stat) => (
               <div
                 key={stat.label}

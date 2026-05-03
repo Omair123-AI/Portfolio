@@ -2,46 +2,25 @@ export default function Projects() {
   const projects = [
     {
       id: 1,
-      title: 'E-Commerce Platform',
-      description: 'A full-stack e-commerce solution with payment integration.',
-      tags: ['React', 'Node.js', 'PostgreSQL', 'Stripe'],
+      title: 'Helmet Detection System',
+      description: 'Real-time helmet detection system using YOLO for safety monitoring and object detection.',
+      tags: ['Python', 'YOLO', 'Computer Vision', 'OpenCV'],
       link: '#',
     },
     {
       id: 2,
-      title: 'Task Management App',
-      description: 'Real-time collaborative task management with live updates.',
-      tags: ['Next.js', 'Firebase', 'Tailwind CSS', 'WebSockets'],
+      title: 'Fraud Detection Analysis',
+      description: 'Analyzed transaction data to detect fraud using data cleaning, EDA, and feature engineering.',
+      tags: ['Python', 'Pandas', 'Data Analysis', 'EDA', 'Visualization'],
       link: '#',
     },
     {
       id: 3,
-      title: 'AI Chat Application',
-      description: 'Intelligent chatbot with natural language processing.',
-      tags: ['React', 'OpenAI API', 'Express', 'MongoDB'],
+      title: 'Food Ordering App UI',
+      description: 'Designed a modern and user-friendly mobile UI for a food ordering application in Figma.',
+      tags: ['Figma', 'UI/UX', 'Mobile Design', 'Prototyping'],
       link: '#',
-    },
-    {
-      id: 4,
-      title: 'Social Media Dashboard',
-      description: 'Analytics dashboard for managing multiple social accounts.',
-      tags: ['Next.js', 'TypeScript', 'Chart.js', 'AWS'],
-      link: '#',
-    },
-    {
-      id: 5,
-      title: 'Mobile Fitness App',
-      description: 'Cross-platform fitness tracking with workout routines.',
-      tags: ['React Native', 'Firebase', 'Node.js'],
-      link: '#',
-    },
-    {
-      id: 6,
-      title: 'Learning Management System',
-      description: 'Complete LMS with video streaming and interactive courses.',
-      tags: ['Next.js', 'PostgreSQL', 'Video.js', 'Docker'],
-      link: '#',
-    },
+    }
   ]
 
   return (
